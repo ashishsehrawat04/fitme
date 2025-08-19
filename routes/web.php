@@ -7,6 +7,9 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('Admin.login');
 });
+
+
+
 Route::get('/admin/home', function () {
     return view('Admin.layout');
 })->name('home');
