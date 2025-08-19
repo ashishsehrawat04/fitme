@@ -8,7 +8,7 @@ Route::get('/', function () {
     return view('Admin.login');
 });
 
-
+// this is my sixth web.php
 
 Route::get('/admin/home', function () {
     return view('Admin.layout');
